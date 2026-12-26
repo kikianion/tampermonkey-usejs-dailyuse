@@ -10,6 +10,8 @@
 // @grant        GM_registerMenuCommand
 // @grant        GM_unregisterMenuCommand
 // @run-at       document-idle
+// @updateURL    https://raw.githubusercontent.com/kikianion/tampermonkey-usejs-dailyuse/refs/heads/main/dim_slider.user.js
+// @downloadURL  https://raw.githubusercontent.com/kikianion/tampermonkey-usejs-dailyuse/refs/heads/main/dim_slider.user.js
 // ==/UserScript==
 
 (function () {
